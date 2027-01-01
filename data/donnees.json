@@ -1,5 +1,5 @@
 {
-  "date_maj_utc": "2027-01-01T15:50:18.519441+00:00",
+  "date_maj_utc": "2027-01-01T15:55:25.414687+00:00",
   "parkings_automobiles": [
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-001",
@@ -18,30 +18,30 @@
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-003",
       "nom": "Pitot",
-      "places_disponibles": 263,
+      "places_disponibles": 262,
       "places_totales": 768,
-      "pourcentage_libre": 34.24
+      "pourcentage_libre": 34.11
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-004",
       "nom": "Gambetta",
-      "places_disponibles": 228,
+      "places_disponibles": 229,
       "places_totales": 470,
-      "pourcentage_libre": 48.51
+      "pourcentage_libre": 48.72
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-005",
       "nom": "Foch Préfecture",
-      "places_disponibles": 498,
+      "places_disponibles": 496,
       "places_totales": 564,
-      "pourcentage_libre": 88.3
+      "pourcentage_libre": 87.94
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-006",
       "nom": "Comédie",
-      "places_disponibles": 385,
+      "places_disponibles": 390,
       "places_totales": 835,
-      "pourcentage_libre": 46.11
+      "pourcentage_libre": 46.71
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-007",
@@ -67,16 +67,16 @@
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-010",
       "nom": "Corum",
-      "places_disponibles": 330,
+      "places_disponibles": 331,
       "places_totales": 474,
-      "pourcentage_libre": 69.62
+      "pourcentage_libre": 69.83
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-011",
       "nom": "Saint Roch",
-      "places_disponibles": 428,
+      "places_disponibles": 426,
       "places_totales": 774,
-      "pourcentage_libre": 55.3
+      "pourcentage_libre": 55.04
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-013",
@@ -88,9 +88,9 @@
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-014",
       "nom": "Circé Odysseum",
-      "places_disponibles": 1088,
+      "places_disponibles": 1085,
       "places_totales": 1200,
-      "pourcentage_libre": 90.67
+      "pourcentage_libre": 90.42
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-015",
@@ -123,16 +123,16 @@
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-019",
       "nom": "Charles de Gaulle",
-      "places_disponibles": 115,
+      "places_disponibles": 116,
       "places_totales": 235,
-      "pourcentage_libre": 48.94
+      "pourcentage_libre": 49.36
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-020",
       "nom": "Garcia Lorca",
-      "places_disponibles": 370,
+      "places_disponibles": 371,
       "places_totales": 400,
-      "pourcentage_libre": 92.5
+      "pourcentage_libre": 92.75
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-021",
@@ -144,9 +144,9 @@
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-022",
       "nom": "Mosson",
-      "places_disponibles": 262,
+      "places_disponibles": 261,
       "places_totales": 328,
-      "pourcentage_libre": 79.88
+      "pourcentage_libre": 79.57
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-023",
