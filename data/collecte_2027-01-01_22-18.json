@@ -1,0 +1,6015 @@
+{
+  "date_maj_utc": "2027-01-01T22:18:40.493610+00:00",
+  "parkings_automobiles": [
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-001",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Arc de Triomphe"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "rue Foch"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Centre-ville"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 5
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 21340172202058
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Ville de Montpellier"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:10:42.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8732007,
+            43.611004
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 10
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 3
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 431
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 9375
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 219,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:10:42.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 190
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-002",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Triangle"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "allee Jule Milhau"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Centre-ville"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Privé"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 32022964405241
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Indigo"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:14:00.842Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8818443,
+            43.609234
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 594
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 158,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:14:00.842Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 190
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-003",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Pitot"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "rue du Carré du Roi"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 9
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 9
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Centre-ville"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 3
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 21340172202058
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Ville de Montpellier"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:14:00.820Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.870191,
+            43.612244
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 10
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 768
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 18000
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 265,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:14:00.820Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 256
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-004",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Gambetta"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "cours Gambetta"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 2
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Centre-ville"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 1
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 21340172202058
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Ville de Montpellier"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:10:38.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8713744,
+            43.606953
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 10
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 470
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 10950
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 215,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:10:38.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 190
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-005",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Foch Préfecture"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "Place des Martyrs de la Resistance"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Centre-ville"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 5
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 21340172202058
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Ville de Montpellier"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:10:30.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.876571,
+            43.61075
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 9
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 564
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 10750
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 492,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:10:30.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 190
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-006",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Comédie"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "place de la Comedie"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 9
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Centre-ville"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 4
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 21340172202058
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Ville de Montpellier"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:10:31.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.879762,
+            43.608562
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 17
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 835
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 19800
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 384,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:10:31.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 185
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-007",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Polygone"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "rue des Pertuisanes"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Centre-ville"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 4
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 21340172202058
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Ville de Montpellier"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2025-12-31T15:42:19.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8847654,
+            43.60837
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 20
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 1942
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 49325
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 1013,
+        "unitCode": "C62",
+        "observedAt": "2025-12-31T15:42:19.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": "N/A"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-008",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Antigone"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "boulevard d'Antigone"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Centre-ville"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 2
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 21340172202058
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Ville de Montpellier"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:11:20.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.888819,
+            43.608715
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 6
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 245
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 4000
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 107,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:11:20.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 185
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-009",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Europa"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "Rue Poséidon"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Centre-ville"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 2
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 21340172202058
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Ville de Montpellier"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:10:59.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8925307,
+            43.60785
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 10
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 582
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 5560
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 495,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:10:59.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 250
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-010",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Corum"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "rue du Faubourg de Nimes"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Centre-ville"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 3
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:10:18.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8822577,
+            43.613888
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 10
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 474
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 334,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:10:18.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 185
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-011",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Saint Roch"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "rue du Grand Saint Jean"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 30
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 40
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Centre-ville"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 11
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 21340172202058
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Ville de Montpellier"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:10:32.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8785508,
+            43.60329
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 12
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 774
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 449,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:10:32.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 200
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-013",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Hôtel de ville"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "avenue Germaine Tillion"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 19
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 2
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Centre-ville"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 4
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 21340172202058
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Ville de Montpellier"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8958533,
+            43.59923
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 15
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 682
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 190
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-014",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Circé Odysseum"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "rue Georges Melies"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Parc relais"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:11:09.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9178495,
+            43.604954
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 1200
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 1109,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:11:09.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 190
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-015",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Jacou"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34120
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "avenue Helène Maingain"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Proximité"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9128847,
+            43.6546
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 80
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": "N/A"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-016",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Georges Pompidou"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34057
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "avenue du Maréchal de Lattre de Tassigny"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Proximité"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9210842,
+            43.649338
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 260
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 200
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-017",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Via Domitia"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34090
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "rue Olympie"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Proximité"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.929538,
+            43.64666
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 60
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": "N/A"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-018",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Notre Dame de Sablassou"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34057
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "chemin du Pech Saint Peyre"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Proximité"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:12:30.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9222953,
+            43.634193
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 350
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 250,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:12:30.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 200
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-019",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Charles de Gaulle"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34057
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "rue du Prado"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Parc relais"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:13:00.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.897762,
+            43.628544
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 235
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 116,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:13:00.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 190
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-020",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Garcia Lorca"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "avenue de Palavas"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Parc relais"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:10:28.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8907158,
+            43.590984
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 400
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 373,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:10:28.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 200
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-021",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Sabines"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "avenue du Colonel Pavelet"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Parc relais"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:12:09.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8602245,
+            43.58383
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 285
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 205,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:12:09.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 200
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-022",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Mosson"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "route de Lodève"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Parc relais"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:10:49.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8196654,
+            43.616238
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 328
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 274,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:10:49.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 210
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-023",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Euromédecine"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "rue de Chambert"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Parc relais"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:11:29.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8277237,
+            43.638954
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 239
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 131,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:11:29.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 200
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-024",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Occitanie"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "avenue du Doyen Giraud"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Parc relais"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:11:49.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.848598,
+            43.634563
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 615
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 539,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:11:49.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 200
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-025",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Juvignac"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34123
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "chemin des Caunelles"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Parc relais"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8096218,
+            43.617405
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 180
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 190
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-026",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Jardins des Halles"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34270
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "rue Emma Blanc"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Centre-ville"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Privé"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Car Hotel"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8305855,
+            43.574963
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 80
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 195
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-027",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Saint-Jean-le-Sec"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34270
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "avenue de Libria"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Parc relais"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:10:08.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8379312,
+            43.570824
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 280
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 231,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:10:08.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 220
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-028",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Lattes"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34129
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "avenue de l'Europe"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Parc relais"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9048176,
+            43.57081
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 50
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": "N/A"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-029",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Parc expo"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34198
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "rue de la foire"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Parc relais"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9456785,
+            43.57291
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 400
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": "N/A"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-030",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Pérols centre"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34198
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "rue Georges Barnoyer"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Parc relais"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9573555,
+            43.56538
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 70
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": "N/A"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-031",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Décathlon"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "boulevard Télémaque"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Commercial"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Privé"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 50056940503239
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Décathlon"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9238005,
+            43.606186
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 744
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 220
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-032",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Ikéa"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "boulevard Télémaque"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Commercial"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Privé"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 35174572400200
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Ikéa"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9255826,
+            43.60461
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 1300
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 250
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-033",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Géant Casino"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "boulevard Télémaque"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Commercial"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Privé"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 42826802302958
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Géant Casino"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9221041,
+            43.603157
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 2050
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 210
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-034",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Mare Nostrum"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "boulevard Pénélope"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Commercial"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Privé"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 78866559400016
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Mare Nostrum"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9190152,
+            43.60237
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 843
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": "N/A"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-035",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Végapolis"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "boulevard Pénélope"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Commercial"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Privé"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 75031007000016
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Végapolis"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9147737,
+            43.602898
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 172
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": "N/A"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-036",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Multiplexe"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "avenue Thomas Jefferson"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Commercial"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Privé"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 43839104700034
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Gaumont"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9141107,
+            43.604153
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 650
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 200
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-037",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "La Mantilla"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "avenue de la mer-Raymond Dugrand"
+      },
+      "nb_2_rm": {
+        "type": "Property",
+        "value": 0
+      },
+      "nb_velo": {
+        "type": "Property",
+        "value": 0
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Centre-ville"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Privé"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 3
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "ouvrage"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 53826912700014
+      },
+      "owner": {
+        "type": "Property",
+        "value": "SERM"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9024,
+            43.598774
+          ]
+        }
+      },
+      "disabledParkingNumber": {
+        "type": "Property",
+        "value": 20
+      },
+      "nb_voitures_electriques": {
+        "type": "Property",
+        "value": 0
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 738
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 190
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-038",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Vicarello"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34057
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "rue de la Crouzette"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 1
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 21340057500014
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Castelnau le Lez"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "status": {
+        "type": "Property",
+        "value": "Open",
+        "observedAt": "2027-01-01T22:14:59.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.898429,
+            43.632656
+          ]
+        }
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 64
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 1350
+      },
+      "availableSpotNumber": {
+        "type": "Property",
+        "value": 20,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:14:59.000Z"
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 190
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-039",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Grés de Montpellier"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34172
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "route de Lavérune"
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Parc relais"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.823938,
+            43.592323
+          ]
+        }
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 450
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 200
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-040",
+      "type": "OffStreetParking",
+      "name": {
+        "type": "Property",
+        "value": "Clapiers"
+      },
+      "insee": {
+        "type": "Property",
+        "value": 34077
+      },
+      "isFree": {
+        "type": "Property",
+        "value": false
+      },
+      "address": {
+        "type": "Property",
+        "value": "RM65"
+      },
+      "typology": {
+        "type": "Property",
+        "value": "Parc relais"
+      },
+      "typeOfUse": {
+        "type": "Property",
+        "value": "tous"
+      },
+      "domaniality": {
+        "type": "Property",
+        "value": "Public"
+      },
+      "levelNumber": {
+        "type": "Property",
+        "value": 0
+      },
+      "parkingType": {
+        "type": "Property",
+        "value": "enclos_en_surface"
+      },
+      "siretNumber": {
+        "type": "Property",
+        "value": 24340001700022
+      },
+      "owner": {
+        "type": "Property",
+        "value": "Montpellier Méditerranée Métropole"
+      },
+      "publicSpaces": {
+        "type": "Property",
+        "value": 0
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.872365,
+            43.654224
+          ]
+        }
+      },
+      "totalSpotNumber": {
+        "type": "Property",
+        "value": 450
+      },
+      "usableSurfaceArea": {
+        "type": "Property",
+        "value": 0
+      },
+      "maximumAllowedHeight": {
+        "type": "Property",
+        "value": 200
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    }
+  ],
+  "stations_velos": [
+    {
+      "id": "urn:ngsi-ld:station:006",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Place Albert 1er - St Charles"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.873375,
+            43.616768
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 26,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 27
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 1,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:007",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Foch"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.873345,
+            43.610989
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 8,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:014",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Beaux-Arts"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-11T08:05:07.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.884981,
+            43.616698
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-11T08:05:07.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 1
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-11T08:05:07.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:018",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Nombre d'Or"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T14:02:11.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.886644,
+            43.607859
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:02:11.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 16
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:02:11.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:020",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Gambetta"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T13:54:10.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.870693,
+            43.607106
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:54:10.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:54:10.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:032",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Prés d'Arènes"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.884611,
+            43.59048
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 8,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:033",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Garcia Lorca"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T14:23:14.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.890616,
+            43.590757
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:23:14.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:23:14.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:040",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Jeu de Mail des Abbés"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T14:55:19.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.883831,
+            43.619701
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:55:19.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:55:19.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:041",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Euromédecine"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.828199,
+            43.639119
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 8,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:042",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Marie Caizergues"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T14:36:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.873812,
+            43.619871
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:36:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:36:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:048",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Hôtel du Département"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.83477,
+            43.621682
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 7,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 1,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:061",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Jean de Beins"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T14:45:17.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.883884,
+            43.609857
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:45:17.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 16
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:45:17.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:002",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Comédie"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.878778,
+            43.608148
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 17,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 20
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 1,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:010",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Rondelet"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.875796,
+            43.603038
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 16,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 16
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:011",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Plan Cabanes"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T13:44:08.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.868389,
+            43.608491
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:44:08.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 12
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:44:08.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:012",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Boutonnet"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.868375,
+            43.622629
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 12,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 12
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:017",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Médiathèque Emile Zola"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.89314,
+            43.608218
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 16,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 16
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:019",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Louis Blanc"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.877648,
+            43.614642
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 16,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 16
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:029",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Richter"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.899263,
+            43.603424
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 15,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 16
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 1,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:030",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Charles Flahault"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T13:10:03.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.86672,
+            43.622038
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:10:03.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:10:03.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:031",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Voltaire"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-11-27T14:15:37.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.888659,
+            43.603767
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-11-27T14:15:37.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-11-27T14:15:37.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:039",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Aiguelongue"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T14:52:18.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.882492,
+            43.626163
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:52:18.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:52:18.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:046",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Père Soulas"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.855603,
+            43.621983
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 8,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:056",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Albert 1er - Cathédrale"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.873218,
+            43.614005
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 12,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 12
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:001",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Rue Jules Ferry - Gare Saint-Roch"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T13:44:08.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.881346,
+            43.605366
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:44:08.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 12
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:44:08.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:004",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Hôtel de Ville"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-11T08:01:06.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.894866,
+            43.599088
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-11T08:01:06.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 16
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-11T08:01:06.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:009",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Observatoire"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.87724,
+            43.606301
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 7,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 1,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:015",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Les Aubes"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T13:05:02.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.893844,
+            43.618692
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:05:02.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:05:02.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:025",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Nouveau Saint-Roch"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T14:10:12.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.875757,
+            43.599817
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:10:12.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:10:12.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:044",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Celleneuve"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.832624,
+            43.61467
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 8,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:045",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Jardin de la Lironde"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.911576,
+            43.60585
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 7,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 1,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:047",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Place Viala"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.855075,
+            43.616812
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 8,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:050",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Parvis Jules Ferry - Gare Saint-Roch"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.879362,
+            43.603889
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 8,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:043",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Sabines"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T13:37:07.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.860031,
+            43.584211
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:37:07.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:37:07.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:055",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Pérols Etang de l'Or"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-11T08:20:09.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.963412,
+            43.558351
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-11T08:20:09.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 68
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-11T08:20:09.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:059",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Sud De France"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T14:45:17.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.9235,
+            43.59562
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:45:17.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:45:17.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:005",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Corum"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-11-27T14:14:37.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.8816,
+            43.613989
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-11-27T14:14:37.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 12
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-11-27T14:14:37.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:013",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Emile Combes"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T13:32:07.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.87998,
+            43.616742
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:32:07.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:32:07.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:016",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Antigone centre"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.890634,
+            43.607942
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 12,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 12
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:021",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Port Marianne"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T14:06:12.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.89851,
+            43.60032
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:06:12.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 16
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:06:12.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:023",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Les Arceaux"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.867734,
+            43.612659
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 8,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:024",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Cité Mion"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T14:08:12.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.884373,
+            43.601143
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:08:12.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:08:12.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:026",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Renouvier"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.867884,
+            43.603553
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 7,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 1,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:034",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Vert Bois"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T14:21:14.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.871179,
+            43.63543
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:21:14.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 16
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:21:14.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:035",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Malbosc"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T12:56:01.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.832861,
+            43.633679
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T12:56:01.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T12:56:01.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:036",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Occitanie"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.849597,
+            43.635689
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 30,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 32
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 2,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:037",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Fac des Sciences"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.861299,
+            43.631318
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 24,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 24
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:038",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Fac de Lettres"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T14:26:14.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.869539,
+            43.630437
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:26:14.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 12
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T14:26:14.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:049",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Tonnelles"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T13:01:02.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.839466,
+            43.615155
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:01:02.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:01:02.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:054",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Providence - Ovalie"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.853421,
+            43.588239
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 8,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:051",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Pont de Lattes - Gare Saint-Roch"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.882393,
+            43.606036
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 12,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 12
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2027-01-01T22:18:16.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    },
+    {
+      "id": "urn:ngsi-ld:station:057",
+      "type": "BikeHireDockingStation",
+      "address": {
+        "type": "Property",
+        "value": {
+          "addressCountry": "FR",
+          "addressLocality": "Montpellier",
+          "streetAddress": "Saint-Guilhem - Courreau"
+        }
+      },
+      "status": {
+        "type": "Property",
+        "value": "working",
+        "observedAt": "2026-12-10T13:27:06.000Z"
+      },
+      "location": {
+        "type": "GeoProperty",
+        "value": {
+          "type": "Point",
+          "coordinates": [
+            3.872752,
+            43.608996
+          ]
+        }
+      },
+      "freeSlotNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:27:06.000Z"
+      },
+      "totalSlotNumber": {
+        "type": "Property",
+        "value": 8
+      },
+      "availableBikeNumber": {
+        "type": "Property",
+        "value": 0,
+        "unitCode": "C62",
+        "observedAt": "2026-12-10T13:27:06.000Z"
+      },
+      "@context": "https://easy-global-market.github.io/ngsild-api-data-models/smartCity/jsonld-contexts/smart-city-compound.jsonld"
+    }
+  ]
+}
