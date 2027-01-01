@@ -1,5 +1,5 @@
 {
-  "date_maj_utc": "2027-01-01T15:44:30.216718+00:00",
+  "date_maj_utc": "2027-01-01T15:50:18.519441+00:00",
   "parkings_automobiles": [
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-001",
@@ -11,9 +11,9 @@
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-002",
       "nom": "Triangle",
-      "places_disponibles": 167,
+      "places_disponibles": 165,
       "places_totales": 594,
-      "pourcentage_libre": 28.11
+      "pourcentage_libre": 27.78
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-003",
@@ -25,16 +25,16 @@
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-004",
       "nom": "Gambetta",
-      "places_disponibles": 229,
+      "places_disponibles": 228,
       "places_totales": 470,
-      "pourcentage_libre": 48.72
+      "pourcentage_libre": 48.51
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-005",
       "nom": "Foch Préfecture",
-      "places_disponibles": 496,
+      "places_disponibles": 498,
       "places_totales": 564,
-      "pourcentage_libre": 87.94
+      "pourcentage_libre": 88.3
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-006",
@@ -67,9 +67,9 @@
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-010",
       "nom": "Corum",
-      "places_disponibles": 329,
+      "places_disponibles": 330,
       "places_totales": 474,
-      "pourcentage_libre": 69.41
+      "pourcentage_libre": 69.62
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-011",
@@ -88,9 +88,9 @@
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-014",
       "nom": "Circé Odysseum",
-      "places_disponibles": 1089,
+      "places_disponibles": 1088,
       "places_totales": 1200,
-      "pourcentage_libre": 90.75
+      "pourcentage_libre": 90.67
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-015",
@@ -116,9 +116,9 @@
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-018",
       "nom": "Notre Dame de Sablassou",
-      "places_disponibles": 247,
+      "places_disponibles": 248,
       "places_totales": 350,
-      "pourcentage_libre": 70.57
+      "pourcentage_libre": 70.86
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-019",
@@ -137,16 +137,16 @@
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-021",
       "nom": "Sabines",
-      "places_disponibles": 194,
+      "places_disponibles": 193,
       "places_totales": 285,
-      "pourcentage_libre": 68.07
+      "pourcentage_libre": 67.72
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-022",
       "nom": "Mosson",
-      "places_disponibles": 261,
+      "places_disponibles": 262,
       "places_totales": 328,
-      "pourcentage_libre": 79.57
+      "pourcentage_libre": 79.88
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-023",
@@ -256,9 +256,9 @@
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-038",
       "nom": "Vicarello",
-      "places_disponibles": 17,
+      "places_disponibles": 18,
       "places_totales": 64,
-      "pourcentage_libre": 26.56
+      "pourcentage_libre": 28.12
     },
     {
       "id": "urn:ngsi-ld:OffStreetParking:34172-P-039",
