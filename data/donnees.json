@@ -1,0 +1,644 @@
+{
+  "date_maj_utc": "2027-01-01T15:44:30.216718+00:00",
+  "parkings_automobiles": [
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-001",
+      "nom": "Arc de Triomphe",
+      "places_disponibles": 230,
+      "places_totales": 431,
+      "pourcentage_libre": 53.36
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-002",
+      "nom": "Triangle",
+      "places_disponibles": 167,
+      "places_totales": 594,
+      "pourcentage_libre": 28.11
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-003",
+      "nom": "Pitot",
+      "places_disponibles": 263,
+      "places_totales": 768,
+      "pourcentage_libre": 34.24
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-004",
+      "nom": "Gambetta",
+      "places_disponibles": 229,
+      "places_totales": 470,
+      "pourcentage_libre": 48.72
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-005",
+      "nom": "Foch Préfecture",
+      "places_disponibles": 496,
+      "places_totales": 564,
+      "pourcentage_libre": 87.94
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-006",
+      "nom": "Comédie",
+      "places_disponibles": 385,
+      "places_totales": 835,
+      "pourcentage_libre": 46.11
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-007",
+      "nom": "Polygone",
+      "places_disponibles": 1013,
+      "places_totales": 1942,
+      "pourcentage_libre": 52.16
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-008",
+      "nom": "Antigone",
+      "places_disponibles": 109,
+      "places_totales": 245,
+      "pourcentage_libre": 44.49
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-009",
+      "nom": "Europa",
+      "places_disponibles": 492,
+      "places_totales": 582,
+      "pourcentage_libre": 84.54
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-010",
+      "nom": "Corum",
+      "places_disponibles": 329,
+      "places_totales": 474,
+      "pourcentage_libre": 69.41
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-011",
+      "nom": "Saint Roch",
+      "places_disponibles": 428,
+      "places_totales": 774,
+      "pourcentage_libre": 55.3
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-013",
+      "nom": "Hôtel de ville",
+      "places_disponibles": null,
+      "places_totales": 682,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-014",
+      "nom": "Circé Odysseum",
+      "places_disponibles": 1089,
+      "places_totales": 1200,
+      "pourcentage_libre": 90.75
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-015",
+      "nom": "Jacou",
+      "places_disponibles": null,
+      "places_totales": 80,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-016",
+      "nom": "Georges Pompidou",
+      "places_disponibles": null,
+      "places_totales": 260,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-017",
+      "nom": "Via Domitia",
+      "places_disponibles": null,
+      "places_totales": 60,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-018",
+      "nom": "Notre Dame de Sablassou",
+      "places_disponibles": 247,
+      "places_totales": 350,
+      "pourcentage_libre": 70.57
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-019",
+      "nom": "Charles de Gaulle",
+      "places_disponibles": 115,
+      "places_totales": 235,
+      "pourcentage_libre": 48.94
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-020",
+      "nom": "Garcia Lorca",
+      "places_disponibles": 370,
+      "places_totales": 400,
+      "pourcentage_libre": 92.5
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-021",
+      "nom": "Sabines",
+      "places_disponibles": 194,
+      "places_totales": 285,
+      "pourcentage_libre": 68.07
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-022",
+      "nom": "Mosson",
+      "places_disponibles": 261,
+      "places_totales": 328,
+      "pourcentage_libre": 79.57
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-023",
+      "nom": "Euromédecine",
+      "places_disponibles": 130,
+      "places_totales": 239,
+      "pourcentage_libre": 54.39
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-024",
+      "nom": "Occitanie",
+      "places_disponibles": 528,
+      "places_totales": 615,
+      "pourcentage_libre": 85.85
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-025",
+      "nom": "Juvignac",
+      "places_disponibles": null,
+      "places_totales": 180,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-026",
+      "nom": "Jardins des Halles",
+      "places_disponibles": null,
+      "places_totales": 80,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-027",
+      "nom": "Saint-Jean-le-Sec",
+      "places_disponibles": 231,
+      "places_totales": 280,
+      "pourcentage_libre": 82.5
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-028",
+      "nom": "Lattes",
+      "places_disponibles": null,
+      "places_totales": 50,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-029",
+      "nom": "Parc expo",
+      "places_disponibles": null,
+      "places_totales": 400,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-030",
+      "nom": "Pérols centre",
+      "places_disponibles": null,
+      "places_totales": 70,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-031",
+      "nom": "Décathlon",
+      "places_disponibles": null,
+      "places_totales": 744,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-032",
+      "nom": "Ikéa",
+      "places_disponibles": null,
+      "places_totales": 1300,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-033",
+      "nom": "Géant Casino",
+      "places_disponibles": null,
+      "places_totales": 2050,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-034",
+      "nom": "Mare Nostrum",
+      "places_disponibles": null,
+      "places_totales": 843,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-035",
+      "nom": "Végapolis",
+      "places_disponibles": null,
+      "places_totales": 172,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-036",
+      "nom": "Multiplexe",
+      "places_disponibles": null,
+      "places_totales": 650,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-037",
+      "nom": "La Mantilla",
+      "places_disponibles": null,
+      "places_totales": 738,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-038",
+      "nom": "Vicarello",
+      "places_disponibles": 17,
+      "places_totales": 64,
+      "pourcentage_libre": 26.56
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-039",
+      "nom": "Grés de Montpellier",
+      "places_disponibles": null,
+      "places_totales": 450,
+      "pourcentage_libre": null
+    },
+    {
+      "id": "urn:ngsi-ld:OffStreetParking:34172-P-040",
+      "nom": "Clapiers",
+      "places_disponibles": null,
+      "places_totales": 450,
+      "pourcentage_libre": null
+    }
+  ],
+  "stations_velos": [
+    {
+      "id": "urn:ngsi-ld:station:006",
+      "adresse": "Place Albert 1er - St Charles",
+      "places_libres": 26,
+      "places_totales": 27,
+      "pourcentage_libre": 96.3
+    },
+    {
+      "id": "urn:ngsi-ld:station:007",
+      "adresse": "Foch",
+      "places_libres": 8,
+      "places_totales": 8,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:014",
+      "adresse": "Beaux-Arts",
+      "places_libres": 0,
+      "places_totales": 1,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:018",
+      "adresse": "Nombre d'Or",
+      "places_libres": 0,
+      "places_totales": 16,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:020",
+      "adresse": "Gambetta",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:032",
+      "adresse": "Prés d'Arènes",
+      "places_libres": 8,
+      "places_totales": 8,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:033",
+      "adresse": "Garcia Lorca",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:040",
+      "adresse": "Jeu de Mail des Abbés",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:041",
+      "adresse": "Euromédecine",
+      "places_libres": 8,
+      "places_totales": 8,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:042",
+      "adresse": "Marie Caizergues",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:048",
+      "adresse": "Hôtel du Département",
+      "places_libres": 7,
+      "places_totales": 8,
+      "pourcentage_libre": 87.5
+    },
+    {
+      "id": "urn:ngsi-ld:station:061",
+      "adresse": "Jean de Beins",
+      "places_libres": 0,
+      "places_totales": 16,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:002",
+      "adresse": "Comédie",
+      "places_libres": 17,
+      "places_totales": 20,
+      "pourcentage_libre": 85.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:010",
+      "adresse": "Rondelet",
+      "places_libres": 16,
+      "places_totales": 16,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:011",
+      "adresse": "Plan Cabanes",
+      "places_libres": 0,
+      "places_totales": 12,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:012",
+      "adresse": "Boutonnet",
+      "places_libres": 12,
+      "places_totales": 12,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:017",
+      "adresse": "Médiathèque Emile Zola",
+      "places_libres": 16,
+      "places_totales": 16,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:019",
+      "adresse": "Louis Blanc",
+      "places_libres": 16,
+      "places_totales": 16,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:029",
+      "adresse": "Richter",
+      "places_libres": 15,
+      "places_totales": 16,
+      "pourcentage_libre": 93.75
+    },
+    {
+      "id": "urn:ngsi-ld:station:030",
+      "adresse": "Charles Flahault",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:031",
+      "adresse": "Voltaire",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:039",
+      "adresse": "Aiguelongue",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:046",
+      "adresse": "Père Soulas",
+      "places_libres": 8,
+      "places_totales": 8,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:056",
+      "adresse": "Albert 1er - Cathédrale",
+      "places_libres": 12,
+      "places_totales": 12,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:001",
+      "adresse": "Rue Jules Ferry - Gare Saint-Roch",
+      "places_libres": 0,
+      "places_totales": 12,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:004",
+      "adresse": "Hôtel de Ville",
+      "places_libres": 0,
+      "places_totales": 16,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:009",
+      "adresse": "Observatoire",
+      "places_libres": 7,
+      "places_totales": 8,
+      "pourcentage_libre": 87.5
+    },
+    {
+      "id": "urn:ngsi-ld:station:015",
+      "adresse": "Les Aubes",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:025",
+      "adresse": "Nouveau Saint-Roch",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:044",
+      "adresse": "Celleneuve",
+      "places_libres": 8,
+      "places_totales": 8,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:045",
+      "adresse": "Jardin de la Lironde",
+      "places_libres": 7,
+      "places_totales": 8,
+      "pourcentage_libre": 87.5
+    },
+    {
+      "id": "urn:ngsi-ld:station:047",
+      "adresse": "Place Viala",
+      "places_libres": 8,
+      "places_totales": 8,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:050",
+      "adresse": "Parvis Jules Ferry - Gare Saint-Roch",
+      "places_libres": 8,
+      "places_totales": 8,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:043",
+      "adresse": "Sabines",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:055",
+      "adresse": "Pérols Etang de l'Or",
+      "places_libres": 0,
+      "places_totales": 68,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:059",
+      "adresse": "Sud De France",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:005",
+      "adresse": "Corum",
+      "places_libres": 0,
+      "places_totales": 12,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:013",
+      "adresse": "Emile Combes",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:016",
+      "adresse": "Antigone centre",
+      "places_libres": 12,
+      "places_totales": 12,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:021",
+      "adresse": "Port Marianne",
+      "places_libres": 0,
+      "places_totales": 16,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:023",
+      "adresse": "Les Arceaux",
+      "places_libres": 8,
+      "places_totales": 8,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:024",
+      "adresse": "Cité Mion",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:026",
+      "adresse": "Renouvier",
+      "places_libres": 7,
+      "places_totales": 8,
+      "pourcentage_libre": 87.5
+    },
+    {
+      "id": "urn:ngsi-ld:station:034",
+      "adresse": "Vert Bois",
+      "places_libres": 0,
+      "places_totales": 16,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:035",
+      "adresse": "Malbosc",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:036",
+      "adresse": "Occitanie",
+      "places_libres": 30,
+      "places_totales": 32,
+      "pourcentage_libre": 93.75
+    },
+    {
+      "id": "urn:ngsi-ld:station:037",
+      "adresse": "Fac des Sciences",
+      "places_libres": 24,
+      "places_totales": 24,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:038",
+      "adresse": "Fac de Lettres",
+      "places_libres": 0,
+      "places_totales": 12,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:049",
+      "adresse": "Tonnelles",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:054",
+      "adresse": "Providence - Ovalie",
+      "places_libres": 8,
+      "places_totales": 8,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:051",
+      "adresse": "Pont de Lattes - Gare Saint-Roch",
+      "places_libres": 12,
+      "places_totales": 12,
+      "pourcentage_libre": 100.0
+    },
+    {
+      "id": "urn:ngsi-ld:station:057",
+      "adresse": "Saint-Guilhem - Courreau",
+      "places_libres": 0,
+      "places_totales": 8,
+      "pourcentage_libre": 0.0
+    }
+  ]
+}
