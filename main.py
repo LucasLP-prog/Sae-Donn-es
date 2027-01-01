@@ -1,103 +1,81 @@
-
-import requests
+import os
 import json
+import requests
 from datetime import datetime, timezone
-from pathlib import Path
 
+# API de Montpellier
 BASE_URL = "https://portail-api-data.montpellier.fr/ngsi-ld/v1/entities"
 
-def recuperer(type_donnee):
-    response = requests.get(
-        BASE_URL,
-        params={"type": type_donnee, "limit": 1000},
+# Types de données à récupérer
+TYPES_DONNEES = {
+    "parkings_automobiles": "OffStreetParking",
+    "stations_velos": "BikeHireDockingStation"
+}
+
+
+def recuperer_donnees(type_donnee):
+    """Récupère les données d'un type depuis l'API."""
+    url = BASE_URL
+
+    reponse = requests.get(
+        url,
+        params={
+            "type": type_donnee,
+            "limit": 1000
+        },
+        headers={"Accept": "application/ld+json"},
         timeout=30
     )
-    response.raise_for_status()
-    data = response.json()
-    if not isinstance(data, list):
-        raise ValueError("Format de réponse inattendu")
-    return data
 
-def valeur(obj, cle):
-    champ = obj.get(cle)
-    if isinstance(champ, dict):
-        return champ.get("value")
-    return champ
+    reponse.raise_for_status()
+    return reponse.json()
 
-def pourcentage(disponible, total):
-    if disponible is None or not total:
-        return None
-    return round(disponible * 100 / total, 2)
 
 def main():
-    print("Récupération des données Montpellier...")
-
-    parkings = recuperer("OffStreetParking")
-    velos = recuperer("BikeHireDockingStation")
-
-    date_collecte = datetime.now(timezone.utc).isoformat()
-
+    # Récupération des deux catégories
     resultat = {
-        "date_maj_utc": date_collecte,
-        "parkings_automobiles": [],
-        "stations_velos": []
+        "date_maj_utc": datetime.now(timezone.utc).isoformat(),
+        "parkings_automobiles": recuperer_donnees(
+            TYPES_DONNEES["parkings_automobiles"]
+        ),
+        "stations_velos": recuperer_donnees(
+            TYPES_DONNEES["stations_velos"]
+        )
     }
 
-    for p in parkings:
-        disponibles = valeur(p, "availableSpotNumber")
-        total = valeur(p, "totalSpotNumber")
+    # Création du dossier data s'il n'existe pas
+    os.makedirs("data", exist_ok=True)
 
-        resultat["parkings_automobiles"].append({
-            "id": p.get("id"),
-            "nom": valeur(p, "name"),
-            "places_disponibles": disponibles,
-            "places_totales": total,
-            "pourcentage_libre": pourcentage(disponibles, total)
-        })
+    # Nom au format année-mois-jour_heure-minutes
+    horodatage = datetime.now(timezone.utc).strftime("%Y-%m-%d_%H-%M")
+    nom_fichier = f"data/collecte_{horodatage}.json"
 
-    for v in velos:
-        disponibles = valeur(v, "freeSlotNumber")
-        total = valeur(v, "totalSlotNumber")
-        adresse = valeur(v, "address") or {}
-        nom = adresse.get("streetAddress") if isinstance(adresse, dict) else adresse
+    # Éviter d'écraser un fichier si deux collectes ont lieu la même minute
+    if os.path.exists(nom_fichier):
+        numero = 2
+        while os.path.exists(f"data/collecte_{horodatage}_{numero}.json"):
+            numero += 1
+        nom_fichier = f"data/collecte_{horodatage}_{numero}.json"
 
-        resultat["stations_velos"].append({
-            "id": v.get("id"),
-            "adresse": nom,
-            "places_libres": disponibles,
-            "places_totales": total,
-            "pourcentage_libre": pourcentage(disponibles, total)
-        })
+    # Enregistrement du nouveau relevé
+    with open(nom_fichier, "w", encoding="utf-8") as fichier:
+        json.dump(
+            resultat,
+            fichier,
+            ensure_ascii=False,
+            indent=2
+        )
 
-    dossier = Path("data")
-    dossier.mkdir(exist_ok=True)
-
-    # Enregistrer le dernier relevé
-    Path("data/donnees.json").write_text(
-        json.dumps(resultat, ensure_ascii=False, indent=2),
-        encoding="utf-8"
+    print(f"Nouvelle collecte enregistrée : {nom_fichier}")
+    print(
+        "Parkings récupérés :",
+        len(resultat["parkings_automobiles"])
+    )
+    print(
+        "Stations vélo récupérées :",
+        len(resultat["stations_velos"])
     )
 
-    # Charger l'historique existant
-    fichier_historique = Path("data/historique.json")
-
-    if fichier_historique.exists():
-        historique = json.loads(fichier_historique.read_text(encoding="utf-8"))
-    else:
-        historique = []
-
-    # Ajouter le nouveau relevé sans supprimer les anciens
-    historique.append(resultat)
-
-    fichier_historique.write_text(
-        json.dumps(historique, ensure_ascii=False, indent=2),
-        encoding="utf-8"
-    )
-
-    print("Collecte terminée !")
-    print("Parkings :", len(parkings))
-    print("Stations vélos :", len(velos))
-    print("Nombre total de relevés :", len(historique))
 
 if __name__ == "__main__":
     main()
