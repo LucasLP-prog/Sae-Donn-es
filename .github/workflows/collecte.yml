@@ -3,6 +3,7 @@ name: Mise à jour des données de Montpellier
 on:
   schedule:
     - cron: "17 * * * *"
+
   workflow_dispatch:
 
 permissions:
@@ -22,19 +23,17 @@ jobs:
           python-version: "3.12"
 
       - name: Installer les dépendances
-        run: pip install -r requirements.txt
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
 
-      - name: Récupérer les données
+      - name: Lancer la collecte
         run: python main.py
 
-      - name: Enregistrer les données
+      - name: Enregistrer le nouveau fichier
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/donnees.json data/historique.json
-          if git diff --cached --quiet; then
-            echo "Aucune modification."
-          else
-            git commit -m "Mise à jour des données"
-            git push
-          fi
+          git add data/
+          git diff --cached --quiet || git commit -m "Nouvelle collecte de données"
+          git push
